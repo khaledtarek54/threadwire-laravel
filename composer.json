@@ -1,6 +1,6 @@
 {
     "name": "tritech/threadwire-laravel",
-    "description": "Official Laravel package for Threadwire: send WhatsApp messages through your own linked numbers with built-in ban protection, verify phone numbers with WhatsApp, and receive signed webhooks as Laravel events.",
+    "description": "Official Laravel package for Threadwire: send WhatsApp messages through your own linked numbers, with sending protection you can turn on, verify phone numbers with WhatsApp, and receive signed webhooks as Laravel events.",
     "type": "library",
     "license": "MIT",
     "keywords": [

@@ -2,6 +2,11 @@
 
 All notable changes to this package are listed here. It follows [Semantic Versioning](https://semver.org).
 
+## 2.3.2 — 2026-11-01
+
+- The package's description on Packagist says sending protection is something you turn on for each number, not "built-in ban protection". Nothing in the code changes.
+- `InstanceStatusUpdated` says what its `data` holds: Threadwire's `instance.status` now names the instance by `instance_id`, as every other event does, and still by `id`.
+
 ## 2.3.1 — 2026-10-19
 
 - The README shows the new `messages()` filters: `chat_id` (a group's too), `status`, `since` and `until`. Nothing in the code changes.
