@@ -7,6 +7,8 @@
 
 The official Laravel package for [Threadwire](https://threadwire.net), the WhatsApp API that keeps your numbers safe.
 
+Threadwire is an unofficial WhatsApp API: you link your own number by scanning a QR code, as for WhatsApp Web, and need no approval from Meta. It is not the official WhatsApp Business API, so WhatsApp can restrict or ban a number used this way. [How sending protects your number](https://threadwire.net/docs/guides/protection) says what lowers that risk.
+
 - **Send** texts, files, locations, contact cards and polls from your own linked WhatsApp numbers, to a person or a group, in one line.
 - **Broadcasts**: one message to many people who wrote to you, each sent on its own, paced, with an opt-out line, pausing by itself if the number is at risk.
 - **Verify phone numbers with WhatsApp**: a one-tap link where the person sends you the code (the safest message there is), or a classic code.
