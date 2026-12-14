@@ -13,7 +13,7 @@ Threadwire is an unofficial WhatsApp API: you link your own number by scanning a
 - **Broadcasts**: one message to many people who wrote to you, each sent on its own, paced, with an opt-out line, pausing by itself if the number is at risk.
 - **Verify phone numbers with WhatsApp**: a one-tap link where the person sends you the code (the safest message there is), or a classic code.
 - **Receive webhooks as Laravel events**: replies, delivery and read receipts, reactions and more, with the signature checked for you.
-- **Protection you can turn on**: with a number's sending protection on, every message goes through Threadwire's pacing, warm-up and daily limits, so the number is far less likely to be banned, and a message that would put it at risk is held or refused, with the reason. It is off until you turn it on for each number (below).
+- **Protection you can turn on**: with a number's sending protection on, every message goes through Threadwire's pacing, warm-up and daily limits, so the number is far less likely to be banned, and a message that would put it at risk is held or refused, with the reason. It is on for a number's first 14 days, then off unless you keep it on (below).
 
 Requires PHP 8.2+ and Laravel 12 or 13, and a [Threadwire](https://threadwire.net) account (7 days free).
 
@@ -165,7 +165,7 @@ A network failure is Laravel's own `Illuminate\Http\Client\ConnectionException`.
 
 ## Protecting your numbers
 
-WhatsApp bans numbers that behave like bots. Threadwire's sending protection makes a number send the way a person would, and holds or refuses what would put it at risk. **It is off until you turn it on, for each number:** on its Protection tab in your panel, or from your app:
+WhatsApp bans numbers that behave like bots. Threadwire's sending protection makes a number send the way a person would, and holds or refuses what would put it at risk. **It is on for a number's first 14 days, when WhatsApp bans most, then off unless you keep it on.** Choose for each number on its Protection tab in your panel, or from your app:
 
 ```php
 Threadwire::json('patch', 'instances/'.$numberId, ['protection_settings' => ['enabled' => true]]);

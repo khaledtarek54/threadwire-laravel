@@ -2,6 +2,10 @@
 
 All notable changes to this package are listed here. It follows [Semantic Versioning](https://semver.org).
 
+## 2.3.4 — 2026-12-14
+
+- The README says what is true now: a number's sending protection is on for its first 14 days, then off unless you keep it on. Nothing in the code changes.
+
 ## 2.3.3 — 2026-11-12
 
 - The package's keywords and README say plainly what Threadwire is: an unofficial WhatsApp API, with your number linked by QR code, and not the official WhatsApp Business API. Nothing in the code changes.
